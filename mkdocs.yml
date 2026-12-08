@@ -8,7 +8,7 @@ site_url: "https://sawangpong.github.io/esp32-s3/"
 # site_dir: site
 
 theme:
-  name: materialx
+  name: material
   language: th
   font:
     text: Sarabun
