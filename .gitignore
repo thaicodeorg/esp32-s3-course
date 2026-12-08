@@ -1,0 +1,82 @@
+# ===== PlatformIO =====
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ===== VS Code =====
+.vscode/
+*.code-workspace
+
+# ===== Python / Virtual Env =====
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== MkDocs Build =====
+site/
+*.html
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== Logs =====
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== IDE/Editor =====
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ===== PlatformIO specific =====
+# Build artifacts
+build/
+dist/
+*.bin
+*.elf
+*.hex
+*.map
+
+# ===== ESP32/Arduino specific =====
+# Sketch build folders
+*/build-*/
+*/.pio/
+
+# ===== Secrets / Keys =====
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+.env.local
+.env.*.local
+
+# ===== Temporary files =====
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# ===== Coverage/Testing =====
+coverage/
+.nyc_output/
+
+# ===== Package manager =====
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
