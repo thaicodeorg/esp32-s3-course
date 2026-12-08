@@ -46,8 +46,6 @@ nav:
   - 📷 โปรเจคกล้อง / Webcam:
     - ESP32-S3 USB Webcam & Camera: esp32s3-webcam/README.md
     - platformio.ini อธิบายละเอียด: esp32s3-webcam/platformio-ini-explained.md
-  - 🎬 วิดีโอแนะนำ:
-    - รายการวิดีโอ ESP32-S3: youtube.md
   - 🔧 หลักสูตร PlatformIO (Community):
     - พื้นฐาน PlatformIO:
       - บทที่ 1 รู้จัก PlatformIO: platformio/chapter01-platformio-intro/README.md
@@ -96,7 +94,8 @@ nav:
       - บทที่ 26 WS2812 RGB LED Strip: chapter26-ws2812-rgb/README.md
       - บทที่ 27 Sound Detection Sensor (KY-037): chapter27-sound-detection/README.md
       - บทที่ 28 Soil Moisture Sensor: chapter28-soil-sensor/README.md
-
+  - 🎬 วิดีโอแนะนำ:
+    - รายการวิดีโอ ESP32-S3: youtube.md
 plugins:
   - search
   - minify:
