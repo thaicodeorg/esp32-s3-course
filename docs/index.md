@@ -15,14 +15,6 @@
 
 ---
 
-## 🎬 วิดีโอแนะนำจาก YouTube
-
-รวมลิงก์วิดีโอสอน ESP32-S3 จาก YouTube (เปิดดูในแท็บใหม่):
-
-- [🎥 ดูรายการวิดีโอทั้งหมด](./youtube/index.html)
-
----
-
 ## 📷 โปรเจคกล้อง / Webcam
 
 สร้างกล้อง USB หรือ Wi-Fi Camera ด้วย ESP32-S3:
@@ -96,8 +88,16 @@
 - [บทที่ 27: Sound Detection Sensor (KY-037)](./chapter27-sound-detection/README.md)
 - [บทที่ 28: Soil Moisture Sensor](./chapter28-soil-sensor/README.md)
 
+---
+
+## 🎬 วิดีโอแนะนำจาก YouTube
+
+รวมลิงก์วิดีโอสอน ESP32-S3 จาก YouTube (เปิดดูในแท็บใหม่):
+
+- [🎥 ดูรายการวิดีโอทั้งหมด](./youtube/index.html)
+
 ### บทพิเศษ
-- [บทที่ 5: 30832 Module](./chapter05-30832-2/README.md)
+- [บทที่ 5: PWM](./chapter05-pwm/README.md)
 
 ---
 
