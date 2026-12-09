@@ -96,6 +96,7 @@ nav:
     - "บทที่ 34: Deep Sleep": chapter34-deep-sleep/README.md
     - "บทที่ 35: SD Card": chapter35-sd-card/README.md
     - "บทที่ 36: Stepper Motor": chapter36-stepper-motor/README.md
+    - "บทที่ 41: FreeRTOS": chapter41-freertos/README.md
 
   - "PlatformIO (VS Code)":
     - "บทที่ 1: รู้จัก PlatformIO": platformio/chapter01-platformio-intro/README.md
@@ -163,6 +164,7 @@ nav:
       - "บทที่ 38": chapter38-aws-iot/README.md
       - "บทที่ 39": chapter39-web-plotter/README.md
       - "บทที่ 40": chapter40-touch-sensor/README.md
+      - "บทที่ 41": chapter41-freertos/README.md
 
 plugins:
   - search
