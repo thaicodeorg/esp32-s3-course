@@ -16,7 +16,7 @@ ESP32-S3 มี UART hardware หลายช่อง (UART0, UART1, UART2) ท
 |---------|--------|---------|
 | ESP32-S3-DevKitC-1 | 1 | ใช้ UART1 หรือ UART2 |
 | TTL to RS485 Module (MAX3485/MAX13487) | 1 | หรือ 2 ตัวสำหรับทดสอบ 2 จุด |
-| สายไฟ Jumper | 若干 | |
+| สายไฟ Jumper | 若干 | ![Jumper Wires](../assets/components/jumper-wires.png) |
 | Terminal Block / สายเคเบิล | 1 | สำหรับสาย RS485 (A, B) |
 | USB-RS485 Adapter (Optional) | 1 | สำหรับทดสอบกับ PC |
 

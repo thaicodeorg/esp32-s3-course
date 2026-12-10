@@ -39,19 +39,19 @@ theme:
 nav:
   - หน้าหลัก: index.md
 
-  - "1. เริ่มต้นใช้งาน":
+  - "เริ่มต้นใช้งาน":
     - "บทที่ 1: รู้จัก ESP32-S3 N16R8": chapter01-esp32-s3-intro/README.md
     - "บทที่ 2: Pinout Reference": chapter02-pinout-reference/README.md
     - "บทที่ 3: เริ่มต้นกับ Arduino IDE": chapter03-getting-started/README.md
     - "บทที่ 5: PWM & Blink": chapter05-pwm/README.md
 
-  - "2. GPIO และ Basic I/O":
+  - "GPIOO":
     - "บทที่ 6: Button ควบคุม LED": chapter06-button-controlled-led/README.md
     - "บทที่ 7: Servo Motor": chapter07-servo-motor/README.md
     - "บทที่ 25: Momentary Push Button": chapter25-momentary-button/README.md
     - "บทที่ 29: RS485 Communication": chapter29-rs485/README.md
 
-  - "3. จอแสดงผล และ Output":
+  - "Display":
     - "บทที่ 17: OLED Display (SSD1306)": chapter17-oled-display/README.md
     - "บทที่ 18: Buzzer": chapter18-buzzer/README.md
     - "บทที่ 19: RGB LED Module (KY-016)": chapter19-rgb-led-module/README.md
@@ -60,30 +60,26 @@ nav:
     - "บทที่ 26: WS2812 RGB LED Strip": chapter26-ws2812-rgb/README.md
     - "บทที่ 9: RGB LED (มือต่อ)": chapter09-rgb-led/README.md
 
-  - "4. เซ็นเซอร์ - สภาพแวดล้อม":
+  - "Sensor":
     - "บทที่ 11: LDR (แสง)": chapter11-ldr-sensor/README.md
     - "บทที่ 23: Rain Drop Sensor": chapter23-rain-drop/README.md
     - "บทที่ 28: Soil Moisture Sensor": chapter28-soil-sensor/README.md
     - "บทที่ 32: DHT Temperature/Humidity": chapter32-dht-sensor/README.md
-
-  - "5. เซ็นเซอร์ - ระยะทาง และการเคลื่อนไหว":
     - "บทที่ 10: IR Sensor": chapter10-ir-sensor/README.md
     - "บทที่ 13: Ultrasonic Sensor": chapter13-ultrasonic/README.md
     - "บทที่ 22: PIR Motion Sensor": chapter22-pir-motion/README.md
-
-  - "6. เซ็นเซอร์ - เสียง และ อื่นๆ":
     - "บทที่ 27: Sound Detection Sensor": chapter27-sound-detection/README.md
     - "บทที่ 24: Heart Rate Sensor": chapter24-heart-rate/README.md
     - "บทที่ 14: MQ2 Gas Sensor": chapter14-mq2-sensor/README.md
     - "บทที่ 40: Touch Sensor": chapter40-touch-sensor/README.md
 
-  - "7. Input Devices":
+  - "Input Devices":
     - "บทที่ 8: RFID RC522": chapter08-rfid/README.md
     - "บทที่ 12: Joystick Module": chapter12-joystick/README.md
     - "บทที่ 15: 4x4 Keypad": chapter15-4x4-keypad/README.md
     - "บทที่ 16: Rotary Encoder": chapter16-rotary-encoder/README.md
 
-  - "8. Communication และ Network":
+  - "Network":
     - "บทที่ 29: RS485 Communication": chapter29-rs485/README.md
     - "บทที่ 30: Web Server": chapter30-web-server/README.md
     - "บทที่ 31: MQTT": chapter31-mqtt/README.md
@@ -91,14 +87,14 @@ nav:
     - "บทที่ 38: AWS IoT": chapter38-aws-iot/README.md
     - "บทที่ 39: Web Plotter": chapter39-web-plotter/README.md
 
-  - "9. Camera และ Advanced":
+  - "Camera":
     - "บทที่ 33: Camera": chapter33-camera/README.md
     - "บทที่ 34: Deep Sleep": chapter34-deep-sleep/README.md
     - "บทที่ 35: SD Card": chapter35-sd-card/README.md
     - "บทที่ 36: Stepper Motor": chapter36-stepper-motor/README.md
     - "บทที่ 41: FreeRTOS": chapter41-freertos/README.md
 
-  - "PlatformIO (VS Code)":
+  - "PlatformIO":
     - "บทที่ 1: รู้จัก PlatformIO": platformio/chapter01-platformio-intro/README.md
     - "บทที่ 2: ติดตั้ง VS Code + PIO": platformio/chapter02-vscode-setup/README.md
     - "บทที่ 3: สร้างโปรเจค ESP32-S3": platformio/chapter03-new-project/README.md
@@ -110,61 +106,15 @@ nav:
     - "บทที่ 9: ESP-IDF Framework": platformio/chapter09-espidf-framework/README.md
     - "บทที่ 10: platformio.ini ขั้นสูง": platformio/chapter10-ini-advanced/README.md
 
-  - "เอกสารทางการ (Official)":
-    - "ESP32-S3-DevKitC-1 v1.0": espressif/README.md
-
-  - "โปรเจคกล้อง / Webcam":
+  - "Webcam":
     - "ESP32-S3 USB Webcam": esp32s3-webcam/README.md
     - "platformio.ini อธิบาย": esp32s3-webcam/platformio-ini-explained.md
 
+  - "เอกสารทางการ":
+    - "ESP32-S3-DevKitC-1 v1.0": espressif/README.md
+
   - "วิดีโอแนะนำ": youtube.md
 
-  - "Arduino IDE Reference (บทเดิม)":
-    - "พื้นฐานบอร์ด":
-      - "บทที่ 1": chapter01-esp32-s3-intro/README.md
-      - "บทที่ 2": chapter02-pinout-reference/README.md
-      - "บทที่ 3": chapter03-getting-started/README.md
-    - "GPIO พื้นฐาน":
-      - "บทที่ 5": chapter05-pwm/README.md
-      - "บทที่ 6": chapter06-button-controlled-led/README.md
-      - "บทที่ 7": chapter07-servo-motor/README.md
-    - "เซ็นเซอร์":
-      - "บทที่ 8": chapter08-rfid/README.md
-      - "บทที่ 9": chapter09-rgb-led/README.md
-      - "บทที่ 10": chapter10-ir-sensor/README.md
-      - "บทที่ 11": chapter11-ldr-sensor/README.md
-      - "บทที่ 12": chapter12-joystick/README.md
-      - "บทที่ 13": chapter13-ultrasonic/README.md
-      - "บทที่ 14": chapter14-mq2-sensor/README.md
-    - "Input และ Display":
-      - "บทที่ 15": chapter15-4x4-keypad/README.md
-      - "บทที่ 16": chapter16-rotary-encoder/README.md
-      - "บทที่ 17": chapter17-oled-display/README.md
-      - "บทที่ 18": chapter18-buzzer/README.md
-      - "บทที่ 19": chapter19-rgb-led-module/README.md
-      - "บทที่ 20": chapter20-led-matrix/README.md
-      - "บทที่ 21": chapter21-7segment-1digit/README.md
-    - "Environment และ Advanced":
-      - "บทที่ 22": chapter22-pir-motion/README.md
-      - "บทที่ 23": chapter23-rain-drop/README.md
-      - "บทที่ 24": chapter24-heart-rate/README.md
-      - "บทที่ 25": chapter25-momentary-button/README.md
-      - "บทที่ 26": chapter26-ws2812-rgb/README.md
-      - "บทที่ 27": chapter27-sound-detection/README.md
-      - "บทที่ 28": chapter28-soil-sensor/README.md
-      - "บทที่ 29": chapter29-rs485/README.md
-      - "บทที่ 30": chapter30-web-server/README.md
-      - "บทที่ 31": chapter31-mqtt/README.md
-      - "บทที่ 32": chapter32-dht-sensor/README.md
-      - "บทที่ 33": chapter33-camera/README.md
-      - "บทที่ 34": chapter34-deep-sleep/README.md
-      - "บทที่ 35": chapter35-sd-card/README.md
-      - "บทที่ 36": chapter36-stepper-motor/README.md
-      - "บทที่ 37": chapter37-http-https/README.md
-      - "บทที่ 38": chapter38-aws-iot/README.md
-      - "บทที่ 39": chapter39-web-plotter/README.md
-      - "บทที่ 40": chapter40-touch-sensor/README.md
-      - "บทที่ 41": chapter41-freertos/README.md
 
 plugins:
   - search

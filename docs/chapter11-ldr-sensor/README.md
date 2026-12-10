@@ -21,8 +21,8 @@ LDR หรือ Photoresistor เป็นตัวต้านทานที�
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
 - LDR / Photoresistor × 1
-- Resistor 10kΩ × 1
-- สายไฟ Jumper
+- Resistor 10kΩ × 1 ![Resistor](../assets/components/resistor.png)
+- สายไฟ Jumper ![Jumper Wires](../assets/components/jumper-wires.png)
 
 ## การเชื่อมต่อ
 

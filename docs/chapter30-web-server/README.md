@@ -6,7 +6,7 @@ ESP32-S3 มี Wi-Fi built-in ทำให้สามารถทำหน้�
 
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
-- LED + Resistor 330Ω (สำหรับทดสอบ)
+- LED + Resistor 330Ω (สำหรับทดสอบ) ![LED](../assets/components/led.png) ![Resistor](../assets/components/resistor.png)
 
 ## โค้ดตัวอย่าง: Web Server พื้นฐาน
 

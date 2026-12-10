@@ -8,10 +8,10 @@ ESP32-S3 มี **Internal Pull-up Resistor** ในตัว ทำให้ไ
 
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
-- Tactile Push Button (SW) × 1
-- LED สีใดก็ได้ × 1
-- Resistor 330Ω × 1 (จำกัดกระแส LED)
-- สายไฟ Jumper
+- Tactile Push Button (SW) × 1 ![Push Button](../assets/components/push-button.png)
+- LED สีใดก็ได้ × 1 ![LED](../assets/components/led.png)
+- Resistor 330Ω × 1 (จำกัดกระแส LED) ![Resistor](../assets/components/resistor.png)
+- สายไฟ Jumper ![Jumper Wires](../assets/components/jumper-wires.png)
 
 ## การเชื่อมต่อ (Pin Connection)
 

@@ -29,7 +29,7 @@ ESP32-S3 เป็นไมโครคอนโทรลเลอร์รุ�
 บอร์ดที่ใช้คือ **ESP32-S3-DevKitC-1** หรือ **ESP32-S3-DevKitM-1** ซึ่งเป็นบอร์ดพัฒนาที่มีขาต่อ GPIO ทั้งหมดออกมาเป็น pin header แบบ 0.1 นิ้ว ติดตั้ง USB-to-UART bridge, regulator 3.3V, ปุ่ม BOOT และ RESET พร้อม LED บนบอร์ดต่อที่ GPIO 2
 
 ## อุปกรณ์ที่ใช้ในบทนี้
-- ESP32-S3-DevKitC-1 (N16R8)
+- ESP32-S3-DevKitC-1 (N16R8) ![ESP32-S3 DevKitC-1](../assets/components/esp32-s3-devkitc-1.png)
 - สาย USB-C
 - คอมพิวเตอร์ที่ติดตั้ง Arduino IDE
 

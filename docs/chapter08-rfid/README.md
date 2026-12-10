@@ -18,9 +18,9 @@ ESP32-S3 มี SPI controller หลายช่อง โดยเราสา
 
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
-- RFID-RC522 Module × 1
-- RFID Card / Key Fob × 1–2 ชิ้น
-- สายไฟ Jumper
+- RFID-RC522 Module × 1 ![RFID RC522](../assets/components/rfid-rc522.jpg)
+- RFID Card / Key Fob × 1–2 ชิ้น ![RFID Tag](../assets/components/rfid-tag.jpg)
+- สายไฟ Jumper ![Jumper Wires](../assets/components/jumper-wires.png)
 
 ## การเชื่อมต่อ (SPI)
 

@@ -12,8 +12,8 @@ Servo Motor เป็นมอเตอร์ที่สามารถหม�
 
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
-- SG90 Servo Motor × 1
-- สายไฟ Jumper (หรือ connector servo ตัดปลายต่อ jumper)
+- SG90 Servo Motor × 1 ![Servo SG90](../assets/components/servo.png)
+- สายไฟ Jumper ![Jumper Wires](../assets/components/jumper-wires.png)
 - แหล่งจ่ายไฟ 5V แยก (แนะนำเสมอถ้า servo มากกว่า 1 ตัว)
 
 ## การเชื่อมต่อ (Pin Connection)

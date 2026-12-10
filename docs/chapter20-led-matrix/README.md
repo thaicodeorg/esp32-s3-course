@@ -8,8 +8,8 @@ MAX7219 รองรับการ cascade (ต่อหลายตัวต�
 
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
-- MAX7219 8x8 LED Matrix Module × 1
-- สายไฟ Jumper
+- MAX7219 8x8 LED Matrix Module × 1 ![MAX7219 Matrix](../assets/components/max7219-matrix.png)
+- สายไฟ Jumper ![Jumper Wires](../assets/components/jumper-wires.png)
 
 ## การเชื่อมต่อ
 

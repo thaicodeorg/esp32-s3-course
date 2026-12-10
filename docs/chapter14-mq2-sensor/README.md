@@ -19,8 +19,8 @@ MQ2 เป็นเซ็นเซอร์ตรวจจับแก๊สแ�
 
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
-- MQ2 Gas Sensor Module × 1
-- สายไฟ Jumper
+- MQ2 Gas Sensor Module × 1 ![MQ2 Gas Sensor](../assets/components/mq2-sensor.png)
+- สายไฟ Jumper ![Jumper Wires](../assets/components/jumper-wires.png)
 
 ## การเชื่อมต่อ
 

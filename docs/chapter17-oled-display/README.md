@@ -8,8 +8,8 @@ OLED (Organic Light Emitting Diode) Display ขนาด 0.96" หรือ 1.3"
 
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
-- OLED 0.96" SSD1306 (I2C, 128×64) × 1
-- สายไฟ Jumper
+- OLED 0.96" SSD1306 (I2C, 128×64) × 1 ![SSD1306 OLED](../assets/components/ssd1306.png)
+- สายไฟ Jumper ![Jumper Wires](../assets/components/jumper-wires.png)
 
 ## การเชื่อมต่อ
 

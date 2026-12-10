@@ -12,8 +12,8 @@ HC-SR04 เป็นเซ็นเซอร์วัดระยะทางโ
 
 ## อุปกรณ์ที่ใช้
 - ESP32-S3-DevKitC-1
-- HC-SR04 Ultrasonic Sensor × 1
-- สายไฟ Jumper
+- HC-SR04 Ultrasonic Sensor × 1 ![HC-SR04](../assets/components/hc-sr04.png)
+- สายไฟ Jumper ![Jumper Wires](../assets/components/jumper-wires.png)
 
 ## การเชื่อมต่อ
 
