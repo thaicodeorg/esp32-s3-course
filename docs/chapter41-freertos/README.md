@@ -16,6 +16,43 @@ FreeRTOS เป็น Real-Time Operating System (RTOS) แบบ Open Source �
 - Task สามารถรันบน Core 0 หรือ Core 1 ได้ (Core Affinity)
 - รองรับ 14 Capacitive Touch, 14 ADC channels ใน ISR context
 
+### 📊 FreeRTOS Task States
+
+```mermaid
+stateDiagram-v2
+    [*] --> Created: xTaskCreate()
+    Created --> Ready: vTaskStartScheduler()
+    Ready --> Running: Scheduler Dispatch
+    Running --> Ready: Preemption / Time Slice
+    Running --> Blocked: vTaskDelay() / Queue/Semaphore Wait
+    Running --> Suspended: vTaskSuspend()
+    Blocked --> Ready: Timeout / Event Occurred
+    Suspended --> Ready: vTaskResume()
+    Running --> Deleted: vTaskDelete()
+    Deleted --> [*]
+```
+
+### 🔧 ESP32-S3 Dual-Core Architecture
+
+```mermaid
+graph TB
+    subgraph "Core 0 (Protocol CPU)"
+        WIFI[WiFi Stack]
+        BT[Bluetooth Stack]
+        TASK0[App Tasks]
+    end
+    
+    subgraph "Core 1 (Application CPU)"
+        TASK1[App Tasks]
+        TASK2[App Tasks]
+        MONITOR[Monitor Task]
+    end
+    
+    IPC[IPC Communication] --> TASK0
+    IPC --> TASK1
+    IPC --> TASK2
+```
+
 ---
 
 ## Workshop 1: Task Creation & Core Affinity
@@ -154,6 +191,47 @@ Monitor running on Core 1
 
 ## Workshop 2: Queue & Inter-Task Communication
 
+### 📦 FreeRTOS Queue Mechanism
+
+```mermaid
+sequenceDiagram
+    participant Producer
+    participant Queue
+    participant Consumer
+    
+    Producer->>Queue: xQueueSend(data, timeout)
+    alt Queue Full
+        Queue-->>Producer: pdFAIL (timeout)
+    else Queue Has Space
+        Queue->>Queue: Store Data
+        Queue-->>Producer: pdPASS
+    end
+    
+    Consumer->>Queue: xQueueReceive(&data, timeout)
+    alt Queue Empty
+        Queue-->>Consumer: Wait (Blocked)
+    else Data Available
+        Queue->>Consumer: Return Data
+        Queue-->>Consumer: pdPASS
+    end
+```
+
+### 🔄 Producer-Consumer Pattern
+
+```mermaid
+graph LR
+    subgraph "Producer Task (Core 0)"
+        P1[Read ADC] --> P2[Create SensorData]
+        P2 --> P3[xQueueSend]
+        P3 -->|Full?| P4[Drop/Wait]
+        P3 -->|Success| Q[(Queue Buffer)]
+    end
+    
+    Q -->|xQueueReceive| C1[Consumer Task (Core 1)]
+    C1 --> C2[Process Data]
+    C2 --> C3[Control LED / Log]
+```
+
 ### วัตถุประสงค์
 - ใช้ **Queue** ส่งข้อมูลระหว่าง Task
 - เรียนรู้ `xQueueCreate()`, `xQueueSend()`, `xQueueReceive()`
@@ -272,6 +350,91 @@ void loop() {
 ---
 
 ## Workshop 3: Semaphore, Mutex & Event Groups
+
+### 🔐 FreeRTOS Synchronization Primitives
+
+```mermaid
+graph TB
+    subgraph "Synchronization Primitives"
+        SEM[Binary Semaphore<br/>Signaling / ISR → Task]
+        MUTEX[Mutex<br/>Mutual Exclusion<br/>Shared Resource]
+        EVENT[Event Groups<br/>Multi-bit Flags<br/>Multi-event Sync]
+        QUEUE[Queue<br/>Data Transfer
+        Producer/Consumer]
+    end
+
+    SEM -->|ISR → Task| TASK1[Task Handler]
+    MUTEX -->|Protect| RES[Shared Resource
+Serial / Global Var]
+    EVENT -->|Multi-bit| TASK2[Event Handler]
+    QUEUE -->|Data| TASK3[Consumer]
+```
+
+### 🔄 Semaphore (ISR → Task Signaling)
+
+```mermaid
+sequenceDiagram
+    participant ISR
+    participant Semaphore
+    participant Task
+    
+    ISR->>Semaphore: xSemaphoreGiveFromISR()
+    Semaphore-->>Task: Unblock (pdTRUE)
+    Task->>Task: Handle Event
+    Task->>Semaphore: xSemaphoreTake()
+```
+
+### 🔒 Mutex (Shared Resource Protection)
+
+```mermaid
+sequenceDiagram
+    participant Task1
+    participant Mutex
+    participant SharedResource
+    participant Task2
+    
+    Task1->>Mutex: xSemaphoreTake()
+    Mutex-->>Task1: pdTRUE (Locked)
+    Task1->>SharedResource: Access Safely
+    Task1->>Mutex: xSemaphoreGive()
+    Mutex-->>Task1: Released
+    
+    Task2->>Mutex: xSemaphoreTake()
+    Mutex-->>Task2: pdTRUE (Locked)
+    Task2->>SharedResource: Access Safely
+    Task2->>Mutex: xSemaphoreGive()
+```
+
+### 🎯 Event Groups (Multi-event Sync)
+
+```mermaid
+stateDiagram-v2
+    [*] --> Waiting: xEventGroupWaitBits()
+    Waiting --> Bit0_Set: Button 1 Pressed
+    Waiting --> Bit1_Set: Button 2 Pressed
+    Bit0_Set --> Handler: Handle Event
+    Bit1_Set --> Handler: Handle Event
+    Handler --> Waiting: Clear Bits / Wait Again
+```
+
+### ⚡ ISR to Task Flow (ESP32-S3)
+
+```mermaid
+sequenceDiagram
+    participant Button
+    participant ISR
+    participant Semaphore
+    participant EventGroup
+    participant Task
+    
+    Button->>ISR: Press (Falling Edge)
+    ISR->>Semaphore: xSemaphoreGiveFromISR()
+    ISR->>EventGroup: xEventGroupSetBitsFromISR()
+    ISR->>Task: portYIELD_FROM_ISR()
+    Task->>Semaphore: xSemaphoreTake()
+    Task->>EventGroup: xEventGroupWaitBits()
+    Task->>Task: Handle Event
+```
 
 ### วัตถุประสงค์
 - ใช้ **Binary Semaphore** สำหรับ ISR → Task Signaling
