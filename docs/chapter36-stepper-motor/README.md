@@ -5,6 +5,7 @@
 Stepper Motor หมุนทีละขั้น (Step) ควบคุมตำแหน่งได้แม่นยำ ไม่ต้องใช้ Encoder ใช้กับ 3D Printer, CNC, Robot Arm, Camera Slider
 
 Driver ที่นิยม:
+
 | Driver | กระแสสูงสุด | Microstepping | หมายเหตุ |
 |--------|------------|---------------|----------|
 | A4988 | 2A | 1/16 | ราคาถูก |
