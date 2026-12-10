@@ -29,5 +29,6 @@
 | [![ESP32-S3 USB Camera](https://img.youtube.com/vi/Hi-6Y12Jhgs/mqdefault.jpg)](https://www.youtube.com/watch?v=Hi-6Y12Jhgs){:target="_blank"} | ESP32-S3 USB Camera & Audio WebSocket Test: UVC + UAC Data Streaming Demo | [▶️ ดูวิดีโอ](https://www.youtube.com/watch?v=Hi-6Y12Jhgs){:target="_blank"} |
 | [![DIY Heat Vision Camera](https://img.youtube.com/vi/yBuEyAyZwvU/mqdefault.jpg)](https://www.youtube.com/watch?v=yBuEyAyZwvU){:target="_blank"} | DIY Heat Vision Camera Using ESP32 & MLX90640 | [▶️ ดูวิดีโอ](https://www.youtube.com/watch?v=yBuEyAyZwvU){:target="_blank"} |
 | [![ESP32-S3 CAM Live Streaming](https://img.youtube.com/vi/j8Bdmp5PMSg/mqdefault.jpg)](https://www.youtube.com/watch?v=j8Bdmp5PMSg){:target="_blank"} | ESP32-S3 CAM Live Video Streaming to Laptop via Ethernet | [▶️ ดูวิดีโอ](https://www.youtube.com/watch?v=j8Bdmp5PMSg){:target="_blank"} |
+| [![ESP32-CAM Getting Started](https://img.youtube.com/vi/-MndWjHHago/mqdefault.jpg)](https://www.youtube.com/watch?v=-MndWjHHago){:target="_blank"} | ESP32-CAM Getting Started | ESP32-CAM Face Detection & Recognition Fully Working | [▶️ ดูวิดีโอ](https://www.youtube.com/watch?v=-MndWjHHago){:target="_blank"} |
 
 > **หมายเหตุ:** เนื้อหาของแต่ละวิดีโอเป็นลิขสิทธิ์ของเจ้าของช่อง YouTube รายการนี้จัดรวมไว้เพื่ออ้างอิงการเรียนรู้เท่านั้น
